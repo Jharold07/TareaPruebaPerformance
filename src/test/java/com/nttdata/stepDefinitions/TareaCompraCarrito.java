@@ -11,6 +11,8 @@ import io.cucumber.java.en.And;
 import io.cucumber.java.en.Then;
 import net.serenitybdd.screenplay.actions.Click;
 import net.serenitybdd.screenplay.waits.WaitUntil;
+import com.nttdata.testing.questions.ValidarCarritoVacio;
+
 
 import static net.serenitybdd.screenplay.GivenWhenThen.seeThat;
 import static net.serenitybdd.screenplay.actors.OnStage.theActorInTheSpotlight;
@@ -51,5 +53,12 @@ public class TareaCompraCarrito {
         theActorInTheSpotlight().should(seeThat(ValidarCompraQuestion.ObtenerTextoCompra(CarroPage.TEXT_PURCHASE),equalTo("Thank you for your purchase!")));
     }
 
+    //
+    @Then("el sistema muestra que no hay productos en el carrito")
+    public void elSistemaMuestraQueNoHayProductosEnElCarrito() {
+        theActorInTheSpotlight().should(
+                seeThat(ValidarCarritoVacio.esVacio(), equalTo(true))
+        );
+    }
 
 }

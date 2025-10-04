@@ -10,5 +10,5 @@
       When se registra ingresando "<username>" "<password>"
       Then se realiza el resgistro de manera exitosa
       Examples:
-        | username   | password  |
-        | Jharold007 | asdasd123 |
+        | username | password |
+        | Bryam    | hola     |

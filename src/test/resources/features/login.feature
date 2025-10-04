@@ -10,5 +10,5 @@
       When se logea con los datos "<username>" "<password>"
       Then se realiza el login de manera exitosa
       Examples:
-        | username   | password  |
-        | Jharold007 | asdasd123 |
+        | username | password |
+        | Bryam    | hola     |

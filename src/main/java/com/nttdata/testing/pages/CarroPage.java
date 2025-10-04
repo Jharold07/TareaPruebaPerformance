@@ -5,24 +5,24 @@ import net.serenitybdd.core.pages.PageObject;
 import net.serenitybdd.screenplay.targets.Target;
 
 public class CarroPage extends PageObject {
+
+
+    //ubicar las filas de la tabla de productos
+    public static final Target PRODUCT_ROWS = Target.the("filas de productos en el carrito")
+            .located(By.cssSelector("#tbodyid > tr"));
+
     public static final Target BTN_CART = Target
             .the("Boton de carrito de compras")
             .located(By.xpath("//*[@id=\"cartur\"]"));
-
     public static final Target BTN_PLACE_ORDER = Target
             .the("Boton para Realizar pedido")
             .located(By.xpath("//*[@id=\"page-wrapper\"]/div/div[2]/button"));
-
-    // FORM TARGETS
-
     public static final Target INP_NAME = Target
             .the("Input para ingresar el nombre")
             .located(By.xpath("//*[@id=\"name\"]"));
-
     public static final Target INP_COUNTRY = Target
             .the("Input para ingresar el pais")
             .located(By.id("country"));
-
     public static final Target INP_CITY = Target
             .the("Input para ingresar la ciudad")
             .located(By.id("city"));

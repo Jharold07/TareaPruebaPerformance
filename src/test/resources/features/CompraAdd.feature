@@ -14,5 +14,11 @@
       And completa el formulario de compra "<name>" "<country>" "<city>" "<card>" "<month>" "<year>"
       Then se realiza la compra de forma exitosa
       Examples:
-        | username  | password  | name    | country | city | card          | month | year |
-        | Jharold07 | asdasd123 | Jharold | peru    | lima | 1234567890123 | 05    | 2025 |
+        | username | password | name    | country | city | card          | month | year |
+        | Bryam    | hola     | Jharold | peru    | lima | 3214567890123 | 06    | 2025 |
+
+    @PruebaVacio
+    Scenario: Validar que el carrito está vacío
+      Given el actor esta en la pagina de inicio
+      And selecciona el boton de carrito de compras
+      Then el sistema muestra que no hay productos en el carrito
